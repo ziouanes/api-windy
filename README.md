@@ -42,12 +42,13 @@ A React Native weather app built with Expo that shows the current weather, next-
 
 ### Configuration
 
-Set your own OpenWeatherMap API key in `config.js`:
+Copy `.env.example` to `.env` and put your own OpenWeatherMap API key in it:
 
-```js
-export const API_KEY = '<your-openweathermap-api-key>';
-export const BASE_URL = 'https://api.openweathermap.org/data/2.5';
+```bash
+EXPO_PUBLIC_OPENWEATHER_API_KEY=your_key
 ```
+
+`config.js` reads it from there, and `.env` is ignored by git. Restart `npx expo start` after changing it.
 
 To show another city, change the `q=Marrakech` query in `fetchWeather` in `App.js`.
 
